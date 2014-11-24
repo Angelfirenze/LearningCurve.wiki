@@ -2,9 +2,9 @@ Git configurations for Any New Machines:
 
 [user/email]
 
-    git config user.name
+    git config --local user.name
 
-    git config user.email    
+    git config --local user.email    
 
 [global/catalogue]    
 
@@ -13,37 +13,47 @@ Git configurations for Any New Machines:
     cat ~/.gitconfig
 
 [core]
-
-    autocrlf { -carriage -return -line -feed } = input
+    git config core.autocrlf (Mac: input, Windows: true) // autocrlf { -carriage -return -line -feed }
 
 [color]
-
+    
     ui = true
+    CODE: git config --system color.ui true
+
 
 [push]
 
     default = simple
-    [b]code:[b] git config --global push.default simple
+    CODE: git config --global push.default simple
 
 [pull]
 
     rebase = true
+    CODE: git config --global pull.rebase true
 
-[rerere]
+[rerere] { reuse recorded resolution }
 
     enabled = true
+    CODE: git config --global rerere.enabled true   
 
-[alias]
+[aliases]
 
-    s = status -s
+    s = status // git -s
+    CODE: git config --global alias.s "status -s"
+    
+
     lg = log --oneline --decorate --all --graph
-    g = grep --break --heading --line-number
-
-[filter: media]
+    CODE: git log 
     
-    clean = git-media-clean %f
-    
+    g = grep --break --heading --line-number // git grep
+    CODE: git grep
 
+ [text editor settings]  
+    CODE: vi ~/.gitconfig
+    CODE: .wq // exit
+
+
+    GIT PROFILES: --local  --global  --system
 
 
     
