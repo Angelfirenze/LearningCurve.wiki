@@ -39,6 +39,7 @@ Git configurations for Any New Machines:
     g = grep --break --heading --line-number
 
 [filter: media]
+    
     clean = git-media-clean %f
     
 
