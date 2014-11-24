@@ -23,6 +23,7 @@ Git configurations for Any New Machines:
 [push]
 
     default = simple
+    [b]code:[b] git config --global push.default simple
 
 [pull]
 
