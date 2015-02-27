@@ -52,8 +52,8 @@ Git configurations for Any New Machines:
     CODE: vi ~/.gitconfig
     CODE: .wq // exit
 
-
-    GIT PROFILES: --local  --global  --system
+ GIT PROFILES: --local  --global  --system
 
  [Git default for Sublime Text 3 terminal/command line]
+
     CODE: git config --global core.editor "open -a 'Sublime Text 3'"
